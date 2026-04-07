@@ -1,0 +1,22 @@
+name: nars_app
+description: "Prototipe Aplikasi E-Commerce NARS Cosmetics"
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  # Menambahkan Google Fonts untuk kesan premium
+  google_fonts: ^6.1.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
